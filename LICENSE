@@ -1,0 +1,16 @@
+Dinoš — pravěký běh
+Copyright © 2026 Ondřej Kaplan. Všechna práva vyhrazena.
+
+Zdrojový kód hry a její původní obsah nejsou uvolněné pod žádnou otevřenou licencí.
+Bez písemného souhlasu autora je není dovoleno šířit, upravovat ani používat k jiným účelům
+než k osobnímu vyzkoušení. O případném uvolnění pod otevřenou licencí rozhoduje autor.
+
+Součásti třetích stran si ponechávají vlastní licence. Úplný seznam s původem a úpravami
+je v souboru credits.json, texty licencí ve složce licenses/:
+
+- Three.js: licence MIT (licenses/MIT-three.txt)
+- písmo Fredoka: SIL Open Font License 1.1 (licenses/OFL-1.1-Fredoka.txt)
+- modely krajiny a zvířat, textury kůry a skal (Quaternius): CC0 1.0 (licenses/Quaternius-CC0.txt)
+- zvuky (Kenney, fvcalderan): CC0 1.0
+- model dinosaura (Meshy) a hudba (Suno): vytvořené na placených účtech autora hry,
+  řídí se podmínkami těchto služeb

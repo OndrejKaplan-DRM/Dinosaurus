@@ -1,0 +1,29 @@
+{
+  "about": "Manifest assetů a autorů (standard I1). Jediný zdroj pro okno O hře (src/ui/shell.mjs) i pro dokumenty. Každá položka: cesta nebo složka, co to je, autor, licence (SPDX nebo podmínky služby), zdroj a úpravy.",
+  "people": [
+    { "role": "Námět a vedení", "name": "Ondřej Kaplan" },
+    { "role": "První verze", "name": "Grok" },
+    { "role": "Verze 2", "name": "ChatGPT" },
+    { "role": "Verze 3", "name": "Claude" }
+  ],
+  "items": [
+    { "path": "public/models/raptor.glb", "what": "Model dinosaura", "author": "Meshy, účet autora hry", "license": "podmínky Meshy pro placený účet",
+      "source": "https://www.meshy.ai/", "modified": "síť zjednodušena na 20 %, textura 1024 px WebP, komprese meshopt (tools/optimize-assets.sh)", "label": "vytvořen v Meshy, účet autora hry" },
+    { "path": "public/fallback/", "what": "Náhledy dinosaura pro úsporné 2D vykreslení", "author": "odvozeno z modelu dinosaura", "license": "podmínky Meshy pro placený účet",
+      "source": "tools/bake-atlas.mjs", "modified": "snímky animací vykreslené z modelu", "show": false },
+    { "path": "public/nature/", "what": "Krajina a zvířata (43 modelů)", "author": "Quaternius", "license": "CC0-1.0",
+      "source": "https://quaternius.com/", "modified": "převod do GLB, komprese meshopt, textury WebP 512 px; atlasy náhledů pro 2D vykreslení", "label": "Quaternius, volné dílo CC0" },
+    { "path": "public/textures/", "what": "Kůra, skály a půda", "author": "Quaternius (kůra, skály); půda vlastní skript", "license": "CC0-1.0",
+      "source": "tools/make-textures.py", "modified": "kůra a skály z textur Bark_NormalTree.png a Rocks_Diffuse.png, dlaždice 512 px, dorovnané barvy; půda generovaná", "label": "kůra a skály Quaternius, půda vlastní, vše CC0" },
+    { "path": "public/audio/", "what": "Zvuky", "author": "Kenney; hmyz fvcalderan", "license": "CC0-1.0",
+      "source": "https://www.kenney.nl/ , https://opengameart.org/content/insect-sounds", "modified": "převod a zkrácení (public/audio/CREDITS.txt)", "label": "Kenney a fvcalderan, CC0" },
+    { "path": "public/music/", "what": "Hudba (8 skladeb)", "author": "Suno, účet autora hry", "license": "podmínky Suno pro placený účet",
+      "source": "https://suno.com/", "modified": "překódováno z původních MP3 do Ogg Opus 56 kb/s", "label": "Suno, účet autora hry" },
+    { "path": "public/fonts/", "what": "Písmo Fredoka", "author": "Ben Nathan a spoluautoři", "license": "OFL-1.1",
+      "source": "https://fontsource.org/fonts/fredoka", "modified": "beze změny (latin a latin-ext, řezy 500 a 700)", "label": "SIL Open Font License 1.1" },
+    { "path": "node:three", "what": "Three.js", "author": "three.js authors", "license": "MIT",
+      "source": "https://threejs.org/", "modified": "beze změny, verze 0.180.0", "label": "licence MIT" },
+    { "path": "docs/snimky/", "what": "Snímky obrazovky verze 2.7", "author": "vlastní snímky ze zkoušek", "license": "součást projektu",
+      "source": "docs/SHELL_HODNOCENI.md", "modified": "", "show": false }
+  ]
+}

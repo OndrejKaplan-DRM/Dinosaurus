@@ -1,0 +1,15 @@
+{
+  "D2": {
+    "value": 0.0,
+    "date": "2026-12-06",
+    "note": "tools/qa/check.cjs MODE=cyklus: 10× běh → pád → menu, geometrie 1478, textury 1626, programy 37, uzly 422 beze změny; Chrome, softwarový WebGL 2"
+  },
+  "F3": {
+    "value": {
+      "draw_calls_low": 1905.0,
+      "tris_low_k": 853.0
+    },
+    "date": "2026-12-06",
+    "note": "za běhu 853 tisíc trojúhelníků, v menu 1026 tisíc"
+  }
+}

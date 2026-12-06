@@ -1,3 +1,11 @@
 node_modules/
-zdroje/dist/
+dist/*
+!dist/Dinos_3.html
+!dist/BUILD.json
 .DS_Store
+*.log
+# std
+Thumbs.db
+.env
+.env.*
+__pycache__/

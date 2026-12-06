@@ -1,0 +1,61 @@
+{
+  "name": "Dinoš — pravěký běh",
+  "id": "dinosaurus",
+  "stage": "S2",
+  "author": "Ondřej Kaplan",
+  "repo": "https://github.com/OndrejKaplan-DRM/Dinosaurus",
+  "distribution": "private",
+  "ai": {
+    "tools": [
+      "Grok",
+      "ChatGPT",
+      "Claude",
+      "Meshy",
+      "Suno"
+    ],
+    "models": [
+      "GPT-6 Astra (verze 2)",
+      "Claude Fable 5.2 (verze 3)"
+    ],
+    "tokens": "neznámé"
+  },
+  "env": {
+    "browser": "Chrome, Edge, Firefox; Safari od 18.4 kvůli hudbě v Ogg",
+    "gpu_low": "Intel HD 520"
+  },
+  "profiles": {
+    "low": {
+      "device": "Lenovo T460: Core i5 6. gen., Intel HD 520, 8 GB RAM",
+      "target_fps": 30,
+      "pixel_ratio_max": 1.0,
+      "setting": "Ostrost obrazu: Úsporná, stíny vypnuté; nouzově Vykreslování: Úsporné 2D"
+    },
+    "mid": {
+      "device": "běžný notebook s Iris Xe, telefon střední třídy",
+      "target_fps": 60,
+      "pixel_ratio_max": 1.3,
+      "setting": "Ostrost obrazu: Střední"
+    },
+    "high": {
+      "device": "herní PC",
+      "target_fps": 60,
+      "pixel_ratio_max": 1.6,
+      "setting": "Ostrost obrazu: Plná, stíny zapnuté (výchozí)"
+    }
+  },
+  "budgets": {
+    "note": "Meze zatím nejsou stanovené z měření na skutečném zařízení; změřené počty scény jsou v .std/attest.json (F3)."
+  },
+  "std": {
+    "stage": "S2",
+    "type": "app",
+    "std_version": "1.3.0",
+    "dist_committed": "dist/Dinos_3.html je hotová hra ke stažení dvojklikem; repo nemá Releases",
+    "src_dirs": [
+      "src"
+    ],
+    "settings_schema": "src/ui/settings-schema.mjs",
+    "build": "esbuild (tools/build.mjs)"
+  },
+  "license": "UNLICENSED"
+}

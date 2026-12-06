@@ -1,0 +1,11 @@
+{
+  "name": "Dinoš — pravěký běh",
+  "version": "3.0.1",
+  "commit": "937f895",
+  "build_date": "2026-12-06T03:03",
+  "official_url": "",
+  "sha256": {
+    "Dinos_3.html": "95fe97939b565b4ba75177dcbdefb3f3c499c63a19f20d6b3903a8c5c72ac42f",
+    "asset-manifest.json": "a9240ca4811173a97df398383b3f619101d58fe9f06b8e653519fc4db2469054"
+  }
+}
