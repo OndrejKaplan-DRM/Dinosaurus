@@ -1,15 +1,15 @@
 {
   "name": "Dinoš — pravěký běh",
   "version": "3.0.1",
-  "build_date": "2026-12-06T03:03",
-  "commit": "937f895",
-  "commits": 16,
+  "build_date": "2026-12-06T03:33",
+  "commit": "dbc56db",
+  "commits": 17,
   "first_commit": "2026-11-19T23:18:59+01:00",
-  "last_commit": "2026-11-20T09:13:32+01:00",
+  "last_commit": "2026-12-06T03:04:56+01:00",
   "history_complete": true,
   "sessions": 1,
-  "journal_entries": 8,
-  "minutes_logged": 16,
+  "journal_entries": 11,
+  "minutes_logged": 51,
   "tests": 19,
   "ai": {
     "tools": [

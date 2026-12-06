@@ -87,7 +87,7 @@ Zkoušky v prohlížeči (Playwright a Chrome; bez grafické karty stačí `--di
 
 ```
 URL=file://$PWD/dist/Dinos_3.html PW=/cesta/k/playwright MODE=funkce node tools/qa/check.cjs   # 33 kontrol chování
-URL=file://$PWD/dist/Dinos_3.html PW=/cesta/k/playwright MODE=layout node tools/qa/check.cjs   # 45 kontrol dosažitelnosti na 5 velikostech
+URL=file://$PWD/dist/Dinos_3.html PW=/cesta/k/playwright MODE=layout node tools/qa/check.cjs   # 40 kontrol dosažitelnosti na 5 velikostech
 URL=file://$PWD/dist/Dinos_3.html PW=/cesta/k/playwright MODE=cyklus node tools/qa/check.cjs   # 10 běhů bez přírůstku prostředků, řízený konec
 ```
 
@@ -102,16 +102,17 @@ Standardy (github.com/OndrejKaplan-DRM/STANDARDS, etapa S2): `python3 <STANDARDS
 
 ## Ověřeno a neověřeno
 
-Ověřeno 20. 11. 2026:
+Ověřeno 6. 12. 2026 nad sestaveným souborem `dist/Dinos_3.html` (verze 3.0.1) v Chrome se softwarovým WebGL 2:
 
-- 107 jednotkových testů.
-- 33 funkčních kontrol v Chrome se softwarovým WebGL 2: klávesnice a fokus, účinek každé z 18 voleb, únik z Vývojáře, pauza a potvrzení, odpočet, trans, výsledky, oživení, trvalost po novém načtení, 2D režim, poškozené záznamy.
+- 108 jednotkových testů.
+- 33 funkčních kontrol: klávesnice a fokus, účinek každé z 18 voleb, únik z Vývojáře, pauza a potvrzení, odpočet, trans, výsledky, oživení, trvalost po novém načtení, 2D režim, poškozené záznamy.
 - 40 kontrol rozložení: 1280×720, 390×844, 844×390, 667×375, 820×1180.
-- Sestavený soubor otevřený z disku (`file://`) na třech velikostech, bez chyb v konzoli.
+- 10 kontrol cyklu a konce: po 10 bězích 0 % přírůstku geometrií, textur, programů a uzlů stránky; řízený konec uvolní grafiku, zvuk i posluchače.
+- Kontrola sestavení: vložená data mají stejné otisky jako zdroje, verze sedí s `package.json`.
 
 Neověřeno:
 
-- **Skutečná grafická karta.** Vše běželo softwarově při 1–4 snímcích za sekundu. Plynulost a vzhled na skutečném zařízení zná až hráč.
+- **Skutečná grafická karta.** Vše běželo softwarově při 1–4 snímcích za sekundu. Plynulost a vzhled na skutečném zařízení zná až hráč. Scéna je těžká: za běhu 1 905 volání kreslení a 853 tisíc trojúhelníků na snímek (viz `TODO.md`).
 - **Zvuk poslechem.** Hudba je překódovaná z původních MP3 na Opus 56 kb/s; hraní a přepínání skladeb hlídají testy, kvalitu poslechu ne.
 - **Skutečný telefon.** Dotyk a rozložení jsou ověřené emulací, ne na zařízení.
 - **Ovladač.** Čtení tlačítek hlídají testy, skutečný ovladač připojený nebyl.
