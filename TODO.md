@@ -4,7 +4,7 @@ Co zbývá po uplatnění standardů (2026-12-06). Pořadí podle přínosu.
 
 ## Čeká na Ondřeje
 
-- [ ] **Archiv 2.7 ve větvi.** `external/dinos-2.7/` má 228 MB a soubor 60,8 MB; kvůli němu padá brána A3 (výjimka do 2027-03-01). Archiv je celý i na větvích `main`, `v3` a `archiv-2.7.1`. Po souhlasu: `git rm -r external/dinos-2.7` na větvi `standardy`, strom klesne na 15 MB a výjimka zanikne.
+- [ ] **Archiv 2.7 ve větvi.** `external/dinos-2.7/` má 209 MB (332 souborů) a soubor 60,8 MB; kvůli němu padá brána A3 (výjimka do 2027-03-01). Archiv je celý i na větvích `main`, `v3` a `archiv-2.7.1`. Po souhlasu: `git rm -r external/dinos-2.7` na větvi `standardy`, strom klesne z 243 na 34 MB a výjimka zanikne.
 - [ ] **Licence.** `LICENSE` říká „všechna práva vyhrazena“. Pokud má být hra otevřená, vybrat licenci (MIT pro kód, CC BY pro obsah) a přepsat `LICENSE` a `project.json`.
 - [ ] **Sloučení** větve `standardy` do `main`.
 - [ ] **Měření na skutečném zařízení** (T460): snímky za sekundu ve hře → `std attest F2 <p95 ms>`; podle výsledku stanovit meze v `project.json` → `budgets`.
