@@ -95,3 +95,16 @@ Neověřeno, stejně jako u 3.0.0: skutečná grafická karta, zvuk poslechem, s
 
 Hra samotná se nezměnila: `dist/Dinos_3.html` je tentýž soubor (verze 3.0.1, zdroje `dbc56db`), proto se zkoušky v prohlížeči neopakovaly. Znovu proběhly jednotkové testy, kontrola sestavení a audit standardů; čísla po rozhodnutí jsou v tabulce.
 
+| Parametr | Před (`v3`) | Po standardech | Po rozhodnutí |
+|---|---|---|---|
+| Velikost stromu | 242,6 MB | 242,6 MB | **34,1 MB** |
+| Verzované soubory | 499 | 522 | 190 |
+| Položky v kořeni | 27 | 21 | 20 |
+| Největší soubor | 60,8 MB | 60,8 MB | 19,2 MB (`dist/Dinos_3.html`) |
+| Nejdelší cesta | 81 znaků | 100 znaků | 47 znaků |
+| Jména s mezerou nebo diakritikou | 72 | 72 | 0 |
+| Audit S2: 100 % / ≥ 75 % / ≥ 50 % | 32 / 38 / 51 % | 76 / 86 / 95 % | 74 / 88 / 95 % |
+| Průměr plnění | 0,46 | 0,91 | 0,90 |
+| Brány | padají A3, H1 | A3 výjimkou | všechny bez výjimky |
+
+Průměr klesl o setinu, protože A3 už není vyňatá, ale počítá se: sestavený soubor má 19,2 MB proti cíli 10 MB (plnění 0,77).
