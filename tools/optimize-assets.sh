@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
-# Zeštíhlení dat hry. Čte původní soubory z archivu verze 2.7 (proměnná ORIG, výchozí external/dinos-2.7) a zapisuje do public/.
-# Když archiv v pracovní kopii není: git worktree add ../dinos-archiv archiv-2.7.1 a ORIG=../dinos-archiv.
+# Zeštíhlení dat hry. Čte původní soubory z archivu verze 2.7 a zapisuje do public/.
+# Archiv je na větvi archiv-2.7.1; připoj ho vedle repa: git worktree add ../dinos-archiv archiv-2.7.1
+# Jiné místo: proměnná ORIG.
 # Potřebuje: gltf-transform (npm i @gltf-transform/cli@4; cesta v proměnné GT) a ffmpeg s libopus.
 #   GT=/cesta/k/node_modules/.bin/gltf-transform bash tools/optimize-assets.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
 GT="${GT:-npx --yes @gltf-transform/cli@4}"
-ORIG="${ORIG:-external/dinos-2.7}"
-[ -d "$ORIG/zdroje/public" ] || { echo "Chybí originály: $ORIG/zdroje/public (nastav ORIG)"; exit 1; }
+ORIG="${ORIG:-../dinos-archiv}"
+[ -d "$ORIG/zdroje/public" ] || { echo "Chybí originály: $ORIG/zdroje/public (git worktree add ../dinos-archiv archiv-2.7.1, nebo nastav ORIG)"; exit 1; }
 SRC="$ORIG/zdroje/public"
 COMMON="--join false --flatten false --palette false --instance false --prune true --weld true --texture-compress webp"
 

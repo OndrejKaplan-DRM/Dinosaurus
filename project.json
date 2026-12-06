@@ -4,7 +4,7 @@
   "stage": "S2",
   "author": "Ondřej Kaplan",
   "repo": "https://github.com/OndrejKaplan-DRM/Dinosaurus",
-  "distribution": "private",
+  "distribution": "public",
   "ai": {
     "tools": [
       "Grok",
@@ -57,5 +57,5 @@
     "settings_schema": "src/ui/settings-schema.mjs",
     "build": "esbuild (tools/build.mjs)"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

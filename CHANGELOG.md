@@ -1,7 +1,16 @@
 # Changelog
 
 Formát podle Keep a Changelog, verze podle SemVer (MAJOR rozbije uložené hry nebo formát, MINOR přidá, PATCH opraví).
-Verze 2.x a starší popisuje archiv v `external/dinos-2.7/` (soubory `README.md`, `SESSION_HANDOFF.md`).
+Verze 2.x a starší popisuje archiv na větvi `archiv-2.7.1` (soubory `README.md`, `SESSION_HANDOFF.md`).
+
+## [Nevydáno]
+
+Změny repa bez nového sestavení (rozhodnutí autora 2026-12-06).
+
+### Změněno
+- Licence kódu je MIT (dřív „všechna práva vyhrazena“); data třetích stran si ponechávají vlastní licence.
+- Archiv verze 2.7 už není ve stromu hlavní větve: je celý na větvi `archiv-2.7.1` (a v historii). Strom se zmenšil z 243 na 34 MB.
+- Nástroje pro data čtou originály z `../dinos-archiv` nebo z proměnné `ORIG`.
 
 ## [3.0.1] – 2026-12-06
 
@@ -16,7 +25,7 @@ Uplatnění standardů (sw-standardy 1.3, etapa S2). Hratelnost se nemění, ulo
 - `project.json`, `CLAUDE.md`, `LICENSE`, `docs/MAP.md`, `TODO.md`, deník `.std/`.
 
 ### Změněno
-- Hra je v kořeni repa (dřív složka `dinos3/`); archiv verze 2.7 je beze změny obsahu ve složce `external/dinos-2.7/`.
+- Hra je v kořeni repa (dřív složka `dinos3/`); archiv verze 2.7 byl beze změny obsahu přesunut do `external/dinos-2.7/` (později na větev `archiv-2.7.1`).
 - Sestavený soubor je `dist/Dinos_3.html` (dřív v kořeni), vedle něj `dist/BUILD.json` s otiskem.
 - 3D pohled při ukončení uvolní geometrie, materiály i textury a vrátí grafický kontext.
 

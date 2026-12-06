@@ -85,3 +85,13 @@ Neověřeno, stejně jako u 3.0.0: skutečná grafická karta, zvuk poslechem, s
 | E1 panel | 0,75 | falešný poplach nástroje: hlasitost hudby a efektů zvlášť hra má |
 
 Úkoly jsou v `TODO.md`, podněty pro nástroj v `STANDARDS/denik/podnety/dinosaurus.md`.
+
+## Dodatek: rozhodnutí autora (6. 12. 2026)
+
+1. **Archiv 2.7 odebrán ze stromu.** Je celý na větvi `archiv-2.7.1` (commit `453ad9a`), na větvi `v3` a v historii. Výjimka A3 je zrušená.
+2. **Licence kódu je MIT.** Data třetích stran si ponechávají vlastní licence (`credits.json`).
+3. **Větev `standardy` je sloučená do `main`** rychlým posunem.
+4. **Scéna se nezeštíhluje.** F3 zůstává nesplněné a je v `TODO.md` jako odložené.
+
+Hra samotná se nezměnila: `dist/Dinos_3.html` je tentýž soubor (verze 3.0.1, zdroje `dbc56db`), proto se zkoušky v prohlížeči neopakovaly. Znovu proběhly jednotkové testy, kontrola sestavení a audit standardů; čísla po rozhodnutí jsou v tabulce.
+

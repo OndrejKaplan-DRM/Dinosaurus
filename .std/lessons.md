@@ -2,7 +2,7 @@
 
 Max 40 řádků. Formát: `- [rozsah] pravidlo. (důkaz, datum)`.
 
-- [struktura repa] Hra patří do kořene; archiv 2.7 v `external/dinos-2.7/` se nemění a nic z něj se nemaže bez Ondřejova souhlasu. (proutek 2026-12-06: 332 souborů se shodnými otisky před a po; hromadné mazání prostředí odmítlo)
+- [struktura repa] Hra patří do kořene; archiv 2.7 je na větvi `archiv-2.7.1` a nemění se. Soubory z repa se nemažou bez Ondřejova výslovného souhlasu: nejdřív přesun a výjimka, smazání až po jeho „ano“. (proutek 2026-12-06: přesun 332 souborů se shodnými otisky, hromadné mazání prostředí odmítlo; Ondřej odebrání schválil týž den)
 - [ukládání] K `localStorage` jen přes `browserStorage()` ze `src/ui/store.mjs`; výchozí parametr `= globalThis.localStorage` se vyhodnotí mimo `try` a v izolovaném rámci shodí start. (C3, test „prohlížeč, který zakáže i čtení localStorage“, 2026-12-06)
 - [posluchače] Posluchač na `window` nebo `document` dostane `signal` z `life`; jinak ho řízený konec nezruší. (D1: 18 posluchačů, 0 uvolněných před proutkem; zkouška cyklus „po konci klávesy nic nespustí“, 2026-12-06)
 - [verze] Verzi měň jen v `package.json`; sestav až po commitu zdrojů, jinak sestavení nese otisk předchozího commitu. (3.0.0 měla verzi ručně na 4 místech; 2026-12-06)

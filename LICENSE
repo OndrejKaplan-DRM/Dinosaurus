@@ -1,16 +1,36 @@
-Dinoš — pravěký běh
-Copyright © 2026 Ondřej Kaplan. Všechna práva vyhrazena.
+MIT License
 
-Zdrojový kód hry a její původní obsah nejsou uvolněné pod žádnou otevřenou licencí.
-Bez písemného souhlasu autora je není dovoleno šířit, upravovat ani používat k jiným účelům
-než k osobnímu vyzkoušení. O případném uvolnění pod otevřenou licencí rozhoduje autor.
+Copyright (c) 2026 Ondřej Kaplan
 
-Součásti třetích stran si ponechávají vlastní licence. Úplný seznam s původem a úpravami
-je v souboru credits.json, texty licencí ve složce licenses/:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-- Three.js: licence MIT (licenses/MIT-three.txt)
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Rozsah (česky)
+
+Licence MIT platí pro zdrojový kód hry (src/, tests/, tools/, index.html) a pro dokumenty.
+Data ve složce public/ a knihovny třetích stran si ponechávají vlastní licence; úplný seznam
+s původem a úpravami je v credits.json, texty licencí ve složce licenses/:
+
+- Three.js: MIT (licenses/MIT-three.txt)
 - písmo Fredoka: SIL Open Font License 1.1 (licenses/OFL-1.1-Fredoka.txt)
 - modely krajiny a zvířat, textury kůry a skal (Quaternius): CC0 1.0 (licenses/Quaternius-CC0.txt)
 - zvuky (Kenney, fvcalderan): CC0 1.0
-- model dinosaura (Meshy) a hudba (Suno): vytvořené na placených účtech autora hry,
-  řídí se podmínkami těchto služeb
+- model dinosaura (Meshy) a hudba (Suno): vytvořené na placených účtech autora hry; jejich
+  další šíření se řídí podmínkami těchto služeb, ne licencí MIT

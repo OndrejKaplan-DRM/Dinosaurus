@@ -1,6 +1,7 @@
 {
   "name": "dinos3",
   "version": "3.0.1",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

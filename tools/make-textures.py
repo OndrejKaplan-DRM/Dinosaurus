@@ -5,7 +5,8 @@ rock.jpg   skála z téhož balíku (Rocks_Diffuse.png)
 ground.jpg vlastní malovaná půda: plošky Voroného diagramu, bezešvá, pevný seed
 
 Barvy se dorovnají na průměr a kontrast, na které jsou vyladěné materiály hry.
-Spuštění: python3 tools/make-textures.py   (čte external/dinos-2.7/asset_sources, píše public/textures)
+Spuštění: python3 tools/make-textures.py   (čte asset_sources z archivu, píše public/textures)
+Archiv je na větvi archiv-2.7.1: git worktree add ../dinos-archiv archiv-2.7.1; jiné místo: proměnná ORIG.
 """
 import glob, os
 import numpy as np
@@ -13,7 +14,7 @@ from PIL import Image, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'public', 'textures')
-SRC = os.path.join(HERE, '..', 'external', 'dinos-2.7', 'asset_sources')
+SRC = os.path.join(os.environ.get('ORIG') or os.path.join(HERE, '..', '..', 'dinos-archiv'), 'asset_sources')
 N = 512
 # (průměr RGB, rozptyl RGB, síla dorovnání barvy 0–1)
 TARGET = {'ground': ((159, 125, 67), (15, 14, 12), 1.0), 'rock': ((150, 132, 104), (27, 26, 26), 1.0), 'wood': ((204, 181, 150), (24, 25, 25), 1.0)}

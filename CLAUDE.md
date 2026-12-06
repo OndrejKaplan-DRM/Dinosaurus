@@ -1,6 +1,6 @@
 # Dinoš: pravidla pro každou sešnu
 
-Hra je v kořeni repa. Archiv verze 2.7 (`external/dinos-2.7/`) se **nemění**: je to předaný balík jiných autorů a zdroj originálů.
+Hra je v kořeni repa. Archiv verze 2.7 je na větvi `archiv-2.7.1` a **nemění se**: je to předaný balík jiných autorů a zdroj originálů (`git worktree add ../dinos-archiv archiv-2.7.1`).
 
 ## Na začátku
 
@@ -20,7 +20,7 @@ Hra je v kořeni repa. Archiv verze 2.7 (`external/dinos-2.7/`) se **nemění**:
 | Propojení a smyčka | `src/app.mjs` (žádná pravidla, žádné kreslení) |
 | Verze | `package.json` → `tools/build-info.mjs` → `__BUILD__` → `src/config.mjs` |
 | Autoři a původ dat | `credits.json` (čte ho okno O hře) |
-| Proč je to takhle | `.std/journal.jsonl` (záznamy `dec`); starší předání v `external/dinos-2.7/SESSION_HANDOFF.md` |
+| Proč je to takhle | `.std/journal.jsonl` (záznamy `dec`); starší předání v `SESSION_HANDOFF.md` na větvi `archiv-2.7.1` a `v3` |
 | Rozbor a známka verze 2.7 | `docs/ANALYZA.md`, `docs/SHELL_HODNOCENI.md` |
 
 ## Pravidla
@@ -31,7 +31,7 @@ Hra je v kořeni repa. Archiv verze 2.7 (`external/dinos-2.7/`) se **nemění**:
 - Posluchač na `window` nebo `document` dostane `signal` z `life` (`app.mjs`), aby ho řízený konec zrušil.
 - Viditelné = zapojené; ničivá akce se ptá; Esc vrací o úroveň; fokus se vrací, odkud přišel.
 - Uložená data: klíče `dinos3:*`; záznamy verze 2 se jen čtou. Změna formátu profilu = zvednout `PROFILE_VERSION` a napsat převod.
-- Data se zeštíhlují skriptem (`tools/optimize-assets.sh`, originály v archivu), ne ručně. Po změně modelů přepsat velikosti v `public/nature/manifest.json` (skript to dělá).
+- Data se zeštíhlují skriptem (`tools/optimize-assets.sh`, originály z `../dinos-archiv` nebo `ORIG`), ne ručně. Po změně modelů přepsat velikosti v `public/nature/manifest.json` (skript to dělá).
 - Neslibuj zkoušku na skutečné grafické kartě, telefonu ani poslech zvuku, dokud neproběhly.
 - Pokus, rozhodnutí, chyba s příčinou → `std.py log …` hned, ne na konci.
 
@@ -53,5 +53,5 @@ Projekt se řídí `sw-standardy` (github.com/OndrejKaplan-DRM/STANDARDS), etapa
 
 - Začátek: `std.py session start "…" --repo .`; konec: `std.py session end "shrnutí" --repo .`
 - Na konci každé sešny zkopíruj `.std/journal.jsonl` do `STANDARDS/denik/journal/dinosaurus.jsonl`, vygeneruj `denik/global.md` a pushni STANDARDS.
-- Změny na větvi `standardy` nebo vlastní; do `main` až se souhlasem Ondřeje.
+- Práce na vlastní větvi; do `main` až se souhlasem Ondřeje. Soubory z repa se nemažou bez jeho výslovného souhlasu.
 - Commity jako `Kristína (Claude) <noreply@anthropic.com>`.

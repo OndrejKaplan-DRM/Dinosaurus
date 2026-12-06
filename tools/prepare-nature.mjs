@@ -2,7 +2,9 @@ import { loadSource } from './nature-source.mjs';
 import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-const input = new URL('../external/dinos-2.7/asset_sources/selection.json', import.meta.url),
+// Originály jsou na větvi archiv-2.7.1 (git worktree add ../dinos-archiv archiv-2.7.1); jiné místo: proměnná ORIG.
+const orig = new URL((process.env.ORIG || '../dinos-archiv').replace(/\/?$/, '/'), new URL('../', import.meta.url));
+const input = new URL('asset_sources/selection.json', orig),
   list = JSON.parse(await readFile(input)),
   manifest = [];
 await mkdir('public/nature', { recursive: true });

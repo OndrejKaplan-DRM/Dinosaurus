@@ -4,7 +4,7 @@ Nekonečný běh ve třech pruzích s malým dravcem. Verze 3 je přestavba Dino
 
 **Spuštění:** otevři `dist/Dinos_3.html` v Chrome, Edge nebo Firefoxu. Soubor má 20,1 MB, obsahuje všechna data a nepotřebuje server ani internet. Zvuk se zapne prvním kliknutím nebo stiskem klávesy. Ze zdrojů: `npm ci && npm run dev`.
 
-Změny po verzích jsou v `CHANGELOG.md`, co zbývá v `TODO.md`. Archiv verze 2.7 je beze změny obsahu v `external/dinos-2.7/`.
+Změny po verzích jsou v `CHANGELOG.md`, co zbývá v `TODO.md`. Archiv verze 2.7 (původní balík, originály modelů a hudby) je na větvi `archiv-2.7.1`; vedle repa ho připojíš příkazem `git worktree add ../dinos-archiv archiv-2.7.1`.
 
 ## Co je nové proti 2.7
 
@@ -66,7 +66,6 @@ tools/                build.mjs, build-info.mjs, validate-build.mjs, optimize-as
 dist/                 Dinos_3.html (hotová hra) a BUILD.json (otisk)
 docs/                 MAP.md, rozbor a známka verze 2.7, záznamy verze 3.0.0
 licenses/             texty licencí součástí třetích stran
-external/dinos-2.7/   archiv verze 2.7 beze změny obsahu (zdroje, originály modelů a hudby)
 credits.json          autoři a původ dat (čte ho okno O hře)
 project.json          manifest projektu (etapa standardů, cílové stroje)
 CLAUDE.md             pravidla pro práci s AI
@@ -91,7 +90,7 @@ URL=file://$PWD/dist/Dinos_3.html PW=/cesta/k/playwright MODE=layout node tools/
 URL=file://$PWD/dist/Dinos_3.html PW=/cesta/k/playwright MODE=cyklus node tools/qa/check.cjs   # 10 běhů bez přírůstku prostředků, řízený konec
 ```
 
-Zeštíhlení dat z originálů (potřebuje `@gltf-transform/cli` a FFmpeg). Originály jsou v archivu; když ve větvi není, připoj ho: `git worktree add ../dinos-archiv archiv-2.7.1` a `ORIG=../dinos-archiv`.
+Zeštíhlení dat z originálů (potřebuje `@gltf-transform/cli` a FFmpeg). Originály jsou na větvi `archiv-2.7.1`; nástroje je čekají v `../dinos-archiv` (`git worktree add ../dinos-archiv archiv-2.7.1`), jiné místo nastaví proměnná `ORIG`.
 
 ```
 GT=/cesta/k/gltf-transform bash tools/optimize-assets.sh
@@ -131,4 +130,4 @@ Neověřeno:
 | Písmo Fredoka | Ben Nathan a spoluautoři | SIL Open Font License 1.1 |
 | Three.js 0.180.0 | three.js | MIT |
 
-Úplný seznam s úpravami je v `credits.json`, texty licencí ve složce `licenses/`. Kód hry: `LICENSE` (všechna práva vyhrazena, dokud autor nerozhodne jinak).
+Úplný seznam s úpravami je v `credits.json`, texty licencí ve složce `licenses/`. Kód hry je pod licencí MIT (`LICENSE`); model dinosaura z Meshy a hudba ze Suno se řídí podmínkami těchto služeb.
